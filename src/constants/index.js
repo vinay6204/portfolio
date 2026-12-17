@@ -4,24 +4,14 @@ import {
   creator,
   web,
   javascript,
-  typescript,
   html,
   css,
   reactjs,
-  redux,
-  tailwind,
   nodejs,
   mongodb,
   git,
-  figma,
   docker,
-  meta,
-  starbucks,
-  tesla,
   shopify,
-  carrent,
-  jobit,
-  tripguide,
   threejs,
 } from "../assets";
 
@@ -35,6 +25,10 @@ export const navLinks = [
     title: "Work",
   },
   {
+    id: "projects",
+    title: "Projects",
+  },
+  {
     id: "contact",
     title: "Contact",
   },
@@ -42,11 +36,11 @@ export const navLinks = [
 
 const services = [
   {
-    title: "Data Science",
+    title: "Next.js / React",
     icon: backend,
   },
   {
-    title: "Full-Stack Web",
+    title: "Node.js / REST APIs",
     icon: web,
   },
   {
@@ -54,7 +48,7 @@ const services = [
     icon: creator,
   },
   {
-    title: "AI / ML Projects",
+    title: "Three.js / WebGL",
     icon: mobile,
   },
   {
@@ -105,12 +99,12 @@ const technologies = [
     icon: git,
   },
   {
-    name: "Linux",
-    icon: docker,
+    name: "Three.js",
+    icon: threejs,
   },
   {
-    name: "VS Code",
-    icon: figma,
+    name: "Next.js",
+    icon: "/next.svg",
   },
   {
     name: "Shopify",
@@ -120,27 +114,26 @@ const technologies = [
 
 const experiences = [
   {
-    title: "Website Developer",
+    title: "Full Stack Developer",
     company_name: "Lock My College · Lucknow",
     icon: web,
     iconBg: "#383E56",
     date: "Oct 2026 - Present",
     points: [
-      "Working as a Website Developer at Lock My College, Lucknow.",
-      "Building and maintaining the company's website and web features.",
+      "Built the CAT 2026 Percentile Predictor in Next.js so MBA applicants can estimate their percentile and chances of an IIM interview.",
+      "Develop and deploy admissions applications on Vercel, from responsive React interfaces to backend workflows.",
+      "Work with marketing on mobile-first landing pages, SEO metadata and Open Graph previews.",
     ],
   },
   {
     title: "Data Science Intern",
-    company_name: "Softpro India",
-    icon: starbucks,
+    company_name: "Softpro India · Lucknow",
+    icon: backend,
     iconBg: "#383E56",
     date: "Jul 2025 - Aug 2025",
     points: [
-      "Worked on Quality Product Analysis using real-world datasets.",
-      "Performed data cleaning, preprocessing, and exploratory data analysis (EDA) using Python.",
-      "Extracted actionable insights to support product quality improvement and business decision-making.",
-      "Gained hands-on experience with Python-based data analysis workflows.",
+      "Cleaned product quality datasets and explored patterns in Python.",
+      "Built a product quality estimator with visualizations to help teams evaluate quality improvements.",
     ],
   },
   {
@@ -158,7 +151,7 @@ const experiences = [
   {
     title: "B.Tech - Computer Science Engineering",
     company_name: "Babu Banarasi Das Northern India Institute of Technology",
-    icon: tesla,
+    icon: web,
     iconBg: "#E6DEDD",
     date: "Aug 2022 - May 2026",
     points: [
@@ -169,13 +162,13 @@ const experiences = [
       "Data Science: data cleaning, preprocessing, exploratory data analysis (EDA) and visualization.",
       "Databases: SQLite, MongoDB.",
       "Tools: Git, Linux, VS Code.",
-      "Built projects including an AI-powered travel application and a Django e-commerce web application.",
+      "Built a Django e-commerce app with authentication, product management and order processing.",
     ],
   },
   {
     title: "Intermediate (CBSE)",
-    company_name: "Loyola High School",
-    icon: shopify,
+    company_name: "Loyola High School, Patna",
+    icon: web,
     iconBg: "#383E56",
     date: "Apr 2020 - May 2022",
     points: [
@@ -184,8 +177,8 @@ const experiences = [
   },
   {
     title: "High School (CBSE)",
-    company_name: "Nalanda Heritage School",
-    icon: meta,
+    company_name: "Nalanda Heritage School, Bihar",
+    icon: web,
     iconBg: "#E6DEDD",
     date: "Apr 2019 - Mar 2020",
     points: [
@@ -196,96 +189,47 @@ const experiences = [
 
 const projects = [
   {
-    name: "AI-Powered Travel Application",
-    description:
-      "AI-based travel platform with an intelligent chatbot and user matchmaking based on shared interests and travel preferences. Focused on scalable backend architecture and personalized user experience.",
-    tags: [
-      {
-        name: "django",
-        color: "blue-text-gradient",
-      },
-      {
-        name: "python",
-        color: "green-text-gradient",
-      },
-      {
-        name: "ai",
-        color: "pink-text-gradient",
-      },
-    ],
-    image: tripguide,
-    source_code_link: "https://explorefusion.online",
+    name: "CAT 2026 Percentile Predictor",
+    description: "I built a Next.js tool for MBA applicants. It applies CAT marking rules as students enter section scores, then estimates their percentile and potential IIM interview calls by category and exam slot.",
+    tags: ["Next.js", "React", "Vercel"],
+    image: "/projects/predictor.jpg",
+    url: "https://predictor.lockmycollege.in",
   },
   {
-    name: "E-Commerce Web Application",
-    description:
-      "Full-stack e-commerce platform with user authentication, product management, and order handling. Built with Django and SQLite, focusing on performance, usability, and secure data handling.",
-    tags: [
-      {
-        name: "django",
-        color: "blue-text-gradient",
-      },
-      {
-        name: "sqlite",
-        color: "green-text-gradient",
-      },
-      {
-        name: "python",
-        color: "pink-text-gradient",
-      },
-    ],
-    image: carrent,
-    source_code_link: "https://movva.co.in",
+    name: "EventCount",
+    description: "I built the registration and check-in flow for events. Attendees receive a unique QR code when they register. Organizers scan it at the venue and track attendance in real time.",
+    tags: ["FullStack", "QR", "Vercel"],
+    image: "/projects/eventcount.jpg",
+    url: "https://eventcount-delta.vercel.app",
   },
   {
-    name: "Quality Product Analysis",
-    description:
-      "Data analysis project applying EDA and visualization techniques to interpret real-world product quality datasets and provide actionable insights to improve product standards.",
-    tags: [
-      {
-        name: "python",
-        color: "blue-text-gradient",
-      },
-      {
-        name: "data-analysis",
-        color: "green-text-gradient",
-      },
-      {
-        name: "visualization",
-        color: "pink-text-gradient",
-      },
-    ],
-    image: jobit,
-    source_code_link: "https://product-quality-estimator-j2er.vercel.app/",
+    name: "Virasat by India",
+    description: "I built a 3D storefront for a perfume and watch brand using Three.js. I developed the catalog, product pages and journal, and used WebP images and search metadata across the site.",
+    tags: ["Three.js", "WebGL", "SEO"],
+    image: "/projects/virasat.jpg",
+    url: "https://perfume-main-virasat.vercel.app",
   },
   {
-    name: "Shopify Development Projects",
-    description:
-      "Customized Shopify themes using Liquid, HTML, CSS, and JavaScript across multiple live client stores, building optimized, conversion-driven product pages and improving store branding, performance, and customer engagement.",
-    tags: [
-      {
-        name: "shopify",
-        color: "blue-text-gradient",
-      },
-      {
-        name: "liquid",
-        color: "green-text-gradient",
-      },
-      {
-        name: "ecommerce",
-        color: "pink-text-gradient",
-      },
-    ],
-    image: web,
-    source_code_link: "https://rugzari.in",
-    live_links: [
-      { name: "rugzari.in", url: "https://rugzari.in" },
-      { name: "giftondemand.in", url: "https://giftondemand.in" },
-      { name: "vemesfashion.com", url: "https://vemesfashion.com" },
-      { name: "movva.co.in", url: "https://movva.co.in" },
-      { name: "hazaraorchards.com", url: "https://hazaraorchards.com" },
-      { name: "owlskyindia.com", url: "https://owlskyindia.com" },
-    ],
+    name: "Vaayu Drop",
+    description: "I built a peer-to-peer file sharing app with previews, chat and transfers to multiple recipients. At a print counter, customers can scan a QR code, share files without signing up and get a pickup token.",
+    tags: ["PWA", "PeerToPeer", "QR"],
+    image: "/projects/vaayudrop.jpg",
+    url: "https://www.vaayudrop.online",
+  },
+  {
+    name: "Shopify Storefronts",
+    description: "I customized Shopify themes and product pages for client stores using Liquid, HTML, CSS and JavaScript. Each store has its own branding and responsive product layouts.",
+    tags: ["Shopify", "Liquid", "JavaScript"],
+    image: "/projects/rugzari.jpg",
+    url: "https://rugzari.in",
+    live_links: ["rugzari.in", "giftondemand.in", "movva.co.in", "hazaraorchards.com", "owlskyindia.com"],
+  },
+  {
+    name: "Product Quality Estimator",
+    description: "During my internship at Softpro India, I cleaned product data in Python, explored patterns and built an estimator with visualizations to support product quality decisions.",
+    tags: ["Python", "EDA", "Visualization"],
+    image: "/projects/estimator.jpg",
+    url: "https://product-quality-estimator-j2er.vercel.app/",
   },
 ];
 

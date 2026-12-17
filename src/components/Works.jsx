@@ -3,7 +3,7 @@ import Tilt from "react-parallax-tilt";
 import { motion } from "framer-motion";
 
 import { styles } from "../styles";
-import { github } from "../assets";
+const tagColors = ["blue-text-gradient", "green-text-gradient", "pink-text-gradient"];
 import { SectionWrapper } from "../hoc";
 import { projects } from "../constants";
 import { fadeIn, textVariant } from "../utils/motion";
@@ -14,12 +14,12 @@ const ProjectCard = ({
   description,
   tags,
   image,
-  source_code_link,
+  url,
   live_links,
 }) => {
   return (
     <motion.div
-      variants={fadeIn("up", "spring", index * 0.5, 0.75)}
+      variants={fadeIn("up", "spring", index * 0.12, 0.75)}
       className='shrink-0 w-[85%] sm:w-auto snap-start'
     >
       <Tilt
@@ -29,39 +29,36 @@ const ProjectCard = ({
         transitionSpeed={450}
         className='bg-tertiary p-5 rounded-2xl sm:w-[360px] w-full'
       >
-        <div className='relative w-full sm:h-[230px] h-[180px]'>
+        <a
+          href={url}
+          target='_blank'
+          rel='noopener noreferrer'
+          aria-label={`Open ${name} in a new tab`}
+          className='relative block w-full sm:h-[230px] h-[180px]'
+        >
           <img
             src={image}
-            alt='project_image'
+            alt=""
+            loading="lazy"
             className='w-full h-full object-cover rounded-2xl'
           />
-
-          <div className='absolute inset-0 flex justify-end m-3 card-img_hover'>
-            <div
-              onClick={() => window.open(source_code_link, "_blank")}
-              className='black-gradient w-10 h-10 rounded-full flex justify-center items-center cursor-pointer'
-            >
-              <img
-                src={github}
-                alt='source code'
-                className='w-1/2 h-1/2 object-contain'
-              />
-            </div>
-          </div>
-        </div>
+          <span className='absolute top-3 right-3 black-gradient w-10 h-10 rounded-full flex justify-center items-center text-white text-xl'>
+            ↗
+          </span>
+        </a>
 
         <div className='mt-5'>
-          <h3 className='text-white font-bold text-[24px]'>{name}</h3>
+          <h3 className='text-white font-bold text-[24px]'><a href={url} target='_blank' rel='noopener noreferrer'>{name}</a></h3>
           <p className='mt-2 text-secondary text-[14px]'>{description}</p>
         </div>
 
         <div className='mt-4 flex flex-wrap gap-2'>
-          {tags.map((tag) => (
+          {tags.map((tag, i) => (
             <p
-              key={`${name}-${tag.name}`}
-              className={`text-[14px] ${tag.color}`}
+              key={`${name}-${tag}`}
+              className={`text-[14px] ${tagColors[i]}`}
             >
-              #{tag.name}
+              #{tag}
             </p>
           ))}
         </div>
@@ -70,14 +67,14 @@ const ProjectCard = ({
           <div className='mt-4 flex flex-wrap gap-2'>
             {live_links.map((link) => (
               <a
-                key={link.url}
-                href={link.url}
+                key={link}
+                href={`https://${link}`}
                 target='_blank'
                 rel='noreferrer'
                 onClick={(e) => e.stopPropagation()}
                 className='text-[12px] px-3 py-1 rounded-full bg-black-100 text-secondary hover:text-white hover:bg-tertiary transition-colors'
               >
-                {link.name}
+                {link}
               </a>
             ))}
           </div>
@@ -100,11 +97,9 @@ const Works = () => {
           variants={fadeIn("", "", 0.1, 1)}
           className='mt-3 text-secondary text-[17px] max-w-3xl leading-[30px]'
         >
-          Following projects showcases my skills and experience through
-          real-world examples of my work. Each project is briefly described with
-          links to code repositories and live demos in it. It reflects my
-          ability to solve complex problems, work with different technologies,
-          and manage projects effectively.
+          Explore the tools I’ve built for college admissions, event check-in
+          and file sharing, alongside my work on 3D and Shopify storefronts.
+          Select a preview to open the live project.
         </motion.p>
       </div>
 
@@ -119,4 +114,4 @@ const Works = () => {
   );
 };
 
-export default SectionWrapper(Works, "");
+export default SectionWrapper(Works, "projects");

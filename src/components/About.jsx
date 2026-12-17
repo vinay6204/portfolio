@@ -48,38 +48,30 @@ const About = () => {
         variants={fadeIn("", "", 0.1, 1)}
         className='mt-4 text-secondary text-[17px] max-w-3xl leading-[30px]'
       >
-        I'm currently working as a Website Developer at Lock My College,
-        Lucknow (since October 2026). I'm a Computer Science Engineering graduate from Babu Banarasi Das
-        Northern India Institute of Technology, Lucknow, with hands-on
-        experience in Data Science, Python, and full-stack web development
-        using Django and Node.js. I enjoy turning real-world problems into
-        working software — from AI-powered platforms and e-commerce systems
-        to custom Shopify storefronts for live client businesses.
+        I’m a Full Stack Developer at Lock My College in Lucknow. I build
+        mobile-first admissions tools with Next.js and React, from the first
+        form field to deployment on Vercel. For our CAT predictor, I turned
+        exam marking rules into instant score and percentile estimates.
       </motion.p>
 
       <motion.p
         variants={fadeIn("", "", 0.2, 1)}
         className='mt-4 text-secondary text-[17px] max-w-3xl leading-[30px]'
       >
-        During my Data Science internship at Softpro India, I worked
-        hands-on with real-world datasets — cleaning, preprocessing, and
-        running exploratory data analysis to extract insights that supported
-        product quality decisions. On the development side, I've built and
-        deployed a Flipkart-inspired e-commerce platform, an AI-powered
-        travel app with chatbot-based trip planning, and customized Shopify
-        themes across six live client stores.
+        I’ve built a QR check-in system for events, a peer-to-peer file
+        sharing app and a 3D storefront with Three.js. I also customize
+        Shopify themes in Liquid and work with marketing teams on landing
+        pages, search metadata and social previews.
       </motion.p>
 
       <motion.p
         variants={fadeIn("", "", 0.3, 1)}
         className='mt-4 text-secondary text-[17px] max-w-3xl leading-[30px]'
       >
-        I bring strong problem-solving and analytical thinking to every
-        project, along with a collaborative approach to working with teams
-        and clients. Outside of academics, I've competed at state and zonal
-        level in basketball and placed in a Mathematics Olympiad — I like
-        that same combination of discipline and quick thinking in my
-        technical work too.
+        I graduated in Computer Science Engineering from Babu Banarasi Das
+        Northern India Institute of Technology. At Softpro India, I used
+        Python to clean and visualize product quality data. Outside of work,
+        I’ve competed in basketball at the state level.
       </motion.p>
       </div>
 

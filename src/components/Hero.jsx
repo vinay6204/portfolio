@@ -19,10 +19,10 @@ const Hero = () => {
             Hi, I'm <span className='text-[#915EFF]'>Vinay Kumar</span>
           </h1>
           <p className={`${styles.heroSubText} mt-2 text-white-100`}>
-            Website Developer at Lock My College, Lucknow
+            Full Stack Developer at Lock My College, Lucknow
             <span className='sm:hidden'>. </span>
             <br className='sm:block hidden' />
-            Full Stack Developer — Python, Django, React
+            Next.js, React, Node.js &amp; Django
           </p>
         </div>
       </div>
